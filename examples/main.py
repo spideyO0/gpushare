@@ -75,6 +75,8 @@ if is_remote:
     print("Generating 512x512 image on REMOTE GPU (via gpushare)...")
     import numpy as np
     import gpushare
+import utils.transport
+import utils.session
     gpu = gpushare.connect()
 
     # Create random data, send to remote GPU, get it back
