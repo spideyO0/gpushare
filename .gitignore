@@ -27,13 +27,11 @@ dist/
 *.whl
 
 # Virtual environments
-.env
 .venv
 venv/
 env/
 
 # IDE / Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -48,4 +46,5 @@ Thumbs.db
 
 # Secrets / local config
 *.local
-.env.local
+config.bat
+node_modules

@@ -876,6 +876,8 @@ def _update_config_server(new_addr):
 def _manage_service(action):
     """Start/stop/restart/status the gpushare-related service. Cross-platform."""
     import platform
+import utils.transport
+import utils.session
     system = platform.system()
     result = {"ok": True, "platform": system, "config_path": _find_config_file() or "not found"}
 
